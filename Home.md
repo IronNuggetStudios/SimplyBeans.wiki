@@ -6,9 +6,15 @@
 Crafted with different bean tiers and their respective ore block variants!
 
 ### Tiers
-Beans are split into 4 tiers,
+Beans are split into 4 tiers, each tier needing the previous to craft
 
 * Tier 1 - Coal
 * Tier 2 - Iron, Gold
 * Tier 3 - Lapis, Redstone, Quartz
 * Tier 4 - Diamond, Emerald
+
+### Processing
+Beans can be turned into their ores by crafting them with stone, they can also be processed by crafting 9 of them in a crafting table. Iron and gold beans can even be smelted in a furnace/blast furnace to get nuggets.
+
+### Soups
+Beans can be made into soups some of which may even provide special effects to the player. Ex. Diamond Soup provide a resistance effect for 30 secs.
