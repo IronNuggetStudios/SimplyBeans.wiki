@@ -6,12 +6,17 @@
 Crafted with different bean tiers and their respective ore block variants!
 
 ### Tiers
-Beans are split into 4 tiers, each tier needing the previous to craft
+Beans are split into 4 tiers, each tier needing the previous to craft. Coal beans are crafted with cocoa beans!
 
 * Tier 1 - Coal
 * Tier 2 - Iron, Gold
 * Tier 3 - Lapis, Redstone, Quartz
 * Tier 4 - Diamond, Emerald
+
+### Farming
+Beans can be planted on any log type, yes even stripped ones!
+
+![](https://cdn.discordapp.com/attachments/311089546743906304/718657912867782716/unknown.png)
 
 ### Processing
 Beans can be turned into their ores by crafting them with stone, they can also be processed by crafting 9 of them in a crafting table. Iron and gold beans can even be smelted in a furnace/blast furnace to get nuggets.
