@@ -1,5 +1,3 @@
-# [Home](https://github.com/IronNuggetStudios/SimplyBeans/wiki)
-
 ## [Beans]
 * [Tiers](https://github.com/IronNuggetStudios/SimplyBeans/wiki#tiers)
 * [Farming](https://github.com/IronNuggetStudios/SimplyBeans/wiki#farming)
