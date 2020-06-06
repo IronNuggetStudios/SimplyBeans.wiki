@@ -2,11 +2,6 @@
 
 ![](https://cdn.discordapp.com/attachments/311089546743906304/718633333688369182/Spacer.png)
 
-### Adds in magic beans
-Crafted with different bean tiers and their respective ore block variants!
-
-![](https://cdn.discordapp.com/attachments/311089546743906304/718633333688369182/Spacer.png)
-
 ### Tiers
 Beans are split into 4 tiers, each tier needing the previous to craft. Coal beans are crafted with cocoa beans!
 
