@@ -25,8 +25,8 @@ Beans can be planted on any log type, yes even stripped ones!
 ![](https://cdn.discordapp.com/attachments/311089546743906304/718633333688369182/Spacer.png)
 
 ### Processing
-* Ores - Beans can be turned into their ores by crafting them with stone
-* Crafting - crafting 9 of them in a crafting table
+* Ores - Beans can be turned into their ores by crafting them with stone.
+* Crafting - Crafting 9 beans in a crafting table.
 * Smelting - Iron and gold beans can even be smelted in a furnace/blast furnace to get nuggets.
 
 ![](https://cdn.discordapp.com/attachments/311089546743906304/718633333688369182/Spacer.png)
