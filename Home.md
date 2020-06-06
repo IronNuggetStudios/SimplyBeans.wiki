@@ -8,7 +8,7 @@ Crafted with different bean tiers and their respective ore block variants!
 ### Tiers
 Beans are split into 4 tiers,
 
-Tier 1 - Coal
-Tier 2 - Iron, Gold
-Tier 3 - Lapis, Redstone, Quartz
-Tier 4 - Diamond, Emerald
+* Tier 1 - Coal
+* Tier 2 - Iron, Gold
+* Tier 3 - Lapis, Redstone, Quartz
+* Tier 4 - Diamond, Emerald
