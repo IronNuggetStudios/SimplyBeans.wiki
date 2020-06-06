@@ -1,4 +1,4 @@
-# [Home](https://github.com/coffeebunni/SimplySalty-1.15.2/wiki)
+# [Home](https://github.com/IronNuggetStudios/SimplyBeans/wiki)
 
 ## [Beans]
 * [Tiers]
@@ -6,4 +6,5 @@
 * [Recipes]
 
 ## [Soups]
-* [Salt Ore]
+* [Types]
+* [Effects]
